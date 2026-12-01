@@ -1,0 +1,25 @@
+# Guía del proyecto Mecatrónica Glazier
+
+- Evoluciona el sitio existente; no lo rehagas ni elimines contenido sin autorización.
+- Trabaja una sola fase por vez y espera autorización antes de iniciar la siguiente.
+- Mantén el stack actual: HTML, CSS y JavaScript nativos; no añadas frameworks innecesarios.
+- Usa el PDF empresarial como fuente de verdad para servicios, productos, marcas, clientes, oficinas y teléfonos.
+- No inventes precios, capacidades, especificaciones, certificaciones, imágenes ni datos comerciales.
+- Si un dato o recurso requerido no aparece en la fuente, déjalo pendiente y anótalo en `FALTANTES.md`.
+- Mantén español de Bolivia, corrige erratas sin alterar el sentido y conserva MECATRÓNICA con tilde en textos.
+- Protege datos personales que no sean necesarios para la presencia pública de la empresa.
+- En Fase 1, organiza el contenido en JSON bajo `data/`; los componentes/páginas deben presentar esos datos.
+- Facilita la edición: para incorporar contenido, evita exigir cambios de lógica o estilos.
+- Usa nombres de código en inglés y contenido/comentarios en español.
+- Mantén archivos legibles, comentarios útiles y marca datos editables con `EDITAR AQUÍ`.
+- Centraliza colores, tipografía, espaciado, radios, sombras, animaciones y breakpoints en tokens CSS.
+- Reutiliza el logo, imágenes, colores, textos y estructura existentes cuando estén disponibles.
+- Mantén rutas compartibles, breadcrumbs y navegación atrás al implementar el desglose de productos.
+- Prioriza móvil desde 320 px; evita desbordamiento horizontal y áreas táctiles menores de 44 px.
+- Asegura navegación por teclado, foco visible, etiquetas accesibles y controles con alternativa a hover.
+- Respeta `prefers-reduced-motion`; limita animaciones decorativas y evita scroll-jacking.
+- Usa placeholders identificables cuando falten imágenes; registra cada recurso faltante.
+- Enlaces telefónicos y de WhatsApp deben usar los números verificados en la fuente.
+- No conectes formularios a servicios externos ni agregues dependencias sin autorización.
+- No afirmes que Lighthouse, dispositivos o funcionalidades pasaron pruebas si no se verificaron.
+- Documenta decisiones, datos faltantes, instrucciones de edición y pasos de comprobación.

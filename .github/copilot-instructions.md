@@ -1,25 +1,19 @@
-# Guía del proyecto Mecatrónica Glazier
+# Instrucciones del proyecto
 
-- Evoluciona el sitio existente; no lo rehagas ni elimines contenido sin autorización.
-- Trabaja una sola fase por vez y espera autorización antes de iniciar la siguiente.
-- Mantén el stack actual: HTML, CSS y JavaScript nativos; no añadas frameworks innecesarios.
-- Usa el PDF empresarial como fuente de verdad para servicios, productos, marcas, clientes, oficinas y teléfonos.
+El detalle de las reglas está en `docs/REGLAS-PROYECTO.md`; el estado y avance están en `PROGRESO.md`.
+
+- Evoluciona el sitio actual con cambios mínimos; no rehagas ni elimines contenido existente.
+- Trabaja una fase a la vez y documenta archivos creados, modificados y sin tocar.
+- Conserva el stack actual: HTML, CSS y JavaScript nativos; no agregues frameworks innecesarios.
+- Usa el documento empresarial como fuente de verdad para contenido, marcas, productos, clientes, oficinas e información de contacto.
 - No inventes precios, capacidades, especificaciones, certificaciones, imágenes ni datos comerciales.
-- Si un dato o recurso requerido no aparece en la fuente, déjalo pendiente y anótalo en `FALTANTES.md`.
-- Mantén español de Bolivia, corrige erratas sin alterar el sentido y conserva MECATRÓNICA con tilde en textos.
-- Protege datos personales que no sean necesarios para la presencia pública de la empresa.
-- En Fase 1, organiza el contenido en JSON bajo `data/`; los componentes/páginas deben presentar esos datos.
-- Facilita la edición: para incorporar contenido, evita exigir cambios de lógica o estilos.
-- Usa nombres de código en inglés y contenido/comentarios en español.
-- Mantén archivos legibles, comentarios útiles y marca datos editables con `EDITAR AQUÍ`.
-- Centraliza colores, tipografía, espaciado, radios, sombras, animaciones y breakpoints en tokens CSS.
-- Reutiliza el logo, imágenes, colores, textos y estructura existentes cuando estén disponibles.
-- Mantén rutas compartibles, breadcrumbs y navegación atrás al implementar el desglose de productos.
-- Prioriza móvil desde 320 px; evita desbordamiento horizontal y áreas táctiles menores de 44 px.
-- Asegura navegación por teclado, foco visible, etiquetas accesibles y controles con alternativa a hover.
-- Respeta `prefers-reduced-motion`; limita animaciones decorativas y evita scroll-jacking.
-- Usa placeholders identificables cuando falten imágenes; registra cada recurso faltante.
-- Enlaces telefónicos y de WhatsApp deben usar los números verificados en la fuente.
-- No conectes formularios a servicios externos ni agregues dependencias sin autorización.
-- No afirmes que Lighthouse, dispositivos o funcionalidades pasaron pruebas si no se verificaron.
-- Documenta decisiones, datos faltantes, instrucciones de edición y pasos de comprobación.
+- Registra en `FALTANTES.md` los datos o recursos que falten cuando se inicie la fase de contenido.
+- Mantén el sitio en español de Bolivia; usa MECATRÓNICA con tilde en textos.
+- Protege los datos personales que no sean necesarios para la presencia pública de la empresa.
+- Mantén el código legible, modular, accesible y fácil de editar; centraliza contenido en datos y estilos en tokens.
+- No añadas dependencias ni cambies de framework sin autorización.
+- Reutiliza estructura, estilos, logo, textos e imágenes existentes cuando estén disponibles.
+- Prioriza responsive desde 320 px, navegación por teclado, foco visible y controles táctiles accesibles.
+- Respeta `prefers-reduced-motion` y evita interacciones que dependan solo de hover.
+- No afirmes que una funcionalidad, Lighthouse o pruebas en dispositivos pasaron sin verificarlas.
+- Registra decisiones, pendientes y pasos de validación en `PROGRESO.md`.

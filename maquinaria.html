@@ -3,13 +3,37 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <base href="/" />
     <meta name="description" content="División de maquinaria industrial y agrícola de Mecatrónica Glazier." />
     <meta name="theme-color" content="#071b36" />
     <title>Maquinaria | Mecatrónica Glazier</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MECATRÓNICA GLAZIER" />
+    <meta property="og:title" content="Maquinaria | Mecatrónica Glazier" />
+    <meta property="og:description" content="División de maquinaria industrial y agrícola de Mecatrónica Glazier." />
+    <meta property="og:image" content="/social-card.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Maquinaria | Mecatrónica Glazier" />
+    <meta name="twitter:description" content="División de maquinaria industrial y agrícola de Mecatrónica Glazier." />
+    <meta name="twitter:image" content="/social-card.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="font" href="https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2" type="font/woff2" crossorigin />
+    <link rel="preload" as="font" href="https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2" type="font/woff2" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" />
+    <link rel="stylesheet" href="theme.css" />
     <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="site-layout.css" />
+    <link rel="stylesheet" href="product-catalog.css" />
+    <link rel="stylesheet" href="phase4.css" />
+    <link rel="stylesheet" href="process-pages.css" />
+    <link rel="stylesheet" href="animations.css" />
+    <link rel="stylesheet" href="print.css" media="print" />
+    <script type="module" src="script.js"></script>
   </head>
   <body id="top" data-page="maquinaria">
+    <a class="skip-link" href="#main-content">Saltar al contenido</a>
     <header class="site-header">
       <a class="brand" href="index.html" aria-label="Mecatrónica Glazier, inicio">
         <span class="brand-mark" aria-hidden="true">MG</span>
@@ -38,13 +62,13 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main-content">
       <section class="subpage-hero machinery-page-hero">
         <div class="subpage-hero-inner reveal">
           <p class="eyebrow eyebrow-light"><span></span> DIVISIÓN DE MAQUINARIA</p>
           <h1>Tecnología para<br /><span>poner en marcha.</span></h1>
           <p>Explora maquinaria industrial, plantas productivas y nuestra división agrícola.</p>
-          <a class="button button-red" href="#catalogo-maquinaria">Ver categorías <span aria-hidden="true">↓</span></a>
+          <a class="button button-red" href="#/productos">Ver categorías <span aria-hidden="true">↓</span></a>
         </div>
         <div class="machine-scene reveal" role="img" aria-label="Ilustración tridimensional animada de un equipo industrial">
           <div class="machine-orbit orbit-a"></div>

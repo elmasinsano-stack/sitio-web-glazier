@@ -1,0 +1,206 @@
+[
+  {
+    "slug": "consultoria-proyectos-industriales",
+    "name": "Consultoría para la elaboración de proyectos industriales públicos y privados",
+    "summary": "Servicio de consultoría integral para la formulación, elaboración, dirección y gestión de proyectos, aplicando técnicas y métodos de última generación, asegurando la sustentabilidad, en el sector público y privado. Incluye todo el Estudio de Diseño Técnico de Preinversión con formato de financiamiento público.",
+    "image": "",
+    "items": [
+      "Diagnóstico de la situación actual.",
+      "Objetivos generales y específicos.",
+      "Estudio de mercado: análisis de oferta y demanda de los insumos y de los productos finales.",
+      "Definición de la naturaleza del negocio.",
+      "Análisis de alternativas de tamaño del proyecto.",
+      "Análisis de la localización.",
+      "Ingeniería del proyecto: análisis de alternativas y selección de la más conveniente. Incluye diseño de la ingeniería del proceso de producción (determinación del proceso productivo; definición de tipos de maquinarias y equipos; layout; análisis de balance), análisis de seguridad industrial y diseño de la infraestructura requerida (estudios básicos de ingeniería; diseño de obras civiles a detalle: memorias de cálculo, cómputos métricos, análisis de precios unitarios, planos constructivos, presupuesto de ingeniería, cronograma de ejecución y especificaciones técnicas).",
+      "Equipamiento: justificación de cantidades; especificaciones técnicas del equipamiento; cotizaciones y presupuesto.",
+      "Capacitación y asistencia técnica.",
+      "Evaluación del impacto ambiental, en el marco de la Ley N° 1333 y sus reglamentos.",
+      "Análisis y diseño de medidas de prevención y gestión del riesgo de desastres y adaptación al cambio climático.",
+      "Determinación de los costos de inversión.",
+      "Estrategia de ejecución del proyecto.",
+      "Plan de operación y mantenimiento de la empresa; determinación de costos de administración, operación y mantenimiento.",
+      "Estructura organizacional para la implementación del proyecto.",
+      "Análisis financiero.",
+      "Evaluación financiera.",
+      "Evaluación económica.",
+      "Análisis de sensibilidad del proyecto.",
+      "Cronograma de ejecución del proyecto.",
+      "Pliego de especificaciones técnicas.",
+      "Conclusiones y recomendaciones."
+    ],
+    "subservices": []
+  },
+  {
+    "slug": "implementacion-puesta-en-marcha",
+    "name": "Implementación y puesta en marcha de proyectos industriales",
+    "summary": "Implementación y puesta en marcha de proyectos industriales; soporte técnico postventa y provisión de repuestos.",
+    "image": "",
+    "items": [],
+    "subservices": []
+  },
+  {
+    "slug": "montaje-mantenimiento-automatizacion",
+    "name": "Montaje, mantenimiento y automatización industrial",
+    "summary": "Montaje y mantenimiento industrial de silos, secadores, máquinas de prelimpieza y sistemas de transporte de granos (elevadores de cangilones, cintas transportadoras, redlers); automatización de procesos industriales; mantenimiento y adecuación de líneas neumáticas.",
+    "image": "",
+    "items": [],
+    "subservices": []
+  },
+  {
+    "slug": "fabricacion-maquinaria-industrial",
+    "name": "Fabricación de maquinaria industrial",
+    "summary": "A pedido de los clientes: máquinas especiales, accesorios y piezas para apoyar líneas de producción y máquinas ya instaladas. Fabricación de maquinaria industrial en general, de estructuras metálicas de soporte de maquinaria y de tinglados industriales.",
+    "image": "",
+    "items": [],
+    "subservices": []
+  },
+  {
+    "slug": "soporte-tecnico-especializado",
+    "name": "Servicio de soporte técnico especializado",
+    "summary": "",
+    "image": "",
+    "items": [],
+    "subservices": [
+      {
+        "slug": "soporte-seleccionadoras",
+        "name": "Seleccionadoras",
+        "summary": "Atención de equipos LAUFFER, WESORT, SANMAK, SELETRON, SELGRON, BUHLER-SORTEX, DAEWON, MEYER y marcas chinas.",
+        "items": [
+          "Mantenimientos preventivos y correctivos.",
+          "Asistencia técnica en pre-instalación, instalación, puesta en marcha y capacitación de operadores.",
+          "Programación de productos y defectos.",
+          "Ajustes de selección: sincronismo, nivel y ganancia.",
+          "Ajustes de tensiones en todas las fuentes y tarjetas.",
+          "Reemplazo de repuestos y accesorios."
+        ]
+      },
+      {
+        "slug": "soporte-envasadoras",
+        "name": "Envasadoras automáticas",
+        "summary": "Atención de equipos TECNOTOK, INDUMAK, EMBAFLUX y marcas chinas.",
+        "items": [
+          "Mantenimientos preventivos y correctivos.",
+          "Ajustes generales.",
+          "Reemplazo de repuestos y accesorios."
+        ]
+      },
+      {
+        "slug": "soporte-lineas-maquinaria",
+        "name": "Líneas de maquinarias",
+        "summary": "Atención de líneas SELETRON, ZACCARIA, SATAKE, SUZUKI, BUHLER, LUCATO y otras.",
+        "items": [
+          "Mantenimientos preventivos y correctivos.",
+          "Ajustes generales.",
+          "Reemplazo de repuestos y accesorios."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "servicios-electricos",
+    "name": "Servicios eléctricos",
+    "summary": "",
+    "image": "",
+    "items": [],
+    "subservices": [
+      {
+        "slug": "asesoria-servicios-publicos-electricidad",
+        "name": "Asesoría a clientes de servicios públicos (energía eléctrica)",
+        "summary": "Trámites ante operadores de red y entidades del Estado afines.",
+        "items": [
+          "Solicitud de condiciones de servicio: independización de cuentas, aumento de carga y servicio nuevo.",
+          "Presentación de proyectos ante operadores de red.",
+          "Consumos y facturación.",
+          "Inconformidad con los tiempos de respuesta de los operadores.",
+          "Acompañamiento técnico en peticiones.",
+          "Trámites de instalación de medidores.",
+          "Revisión preliminar de proyectos para la certificación NB-777 y NRECA.",
+          "Revisión preliminar de la documentación legal exigida.",
+          "Peticiones y recursos por calidad del servicio.",
+          "Propiedad de activos."
+        ]
+      },
+      {
+        "slug": "consultoria-proyectos-electricos",
+        "name": "Consultoría de proyectos eléctricos",
+        "summary": "Análisis y estudios sobre reducción de pérdidas de energía, optimización de procesos y uso racional de energía; instalación o ampliación de infraestructura eléctrica con cargas especiales; proyectos con energías renovables; estudios de factibilidad y análisis de puntos de conexión; orientación en requerimientos y estructuración de proyectos ante operadores de red; gerencia de proyectos eléctricos con metodologías que aseguran el cumplimiento de compromisos y metas.",
+        "items": []
+      },
+      {
+        "slug": "diseno-ingenieria-electrica",
+        "name": "Diseño de proyectos en ingeniería eléctrica",
+        "summary": "Urbanismo, redes de media y baja tensión, subestaciones MT/BT y alumbrado público; instalaciones residenciales, comerciales e industriales; gestión de requerimientos eléctricos para proyectos industriales, comerciales y urbanísticos; iluminación interna y externa; sistemas de protección contra descargas atmosféricas (PAT); sistemas de control y automatización industrial.",
+        "items": []
+      },
+      {
+        "slug": "montaje-tableros-electricos",
+        "name": "Montaje de tableros",
+        "summary": "Armado e instalación de tableros eléctricos en proyectos industriales, empresas y edificios, con técnicos especializados en normas y técnicas de electricidad.",
+        "items": [
+          "Gabinetes eléctricos en general.",
+          "Tableros principales.",
+          "Tableros de centro de control de motores (CCM).",
+          "Tablero eléctrico de fuerza: principal de una instalación, aloja los dispositivos de protección y maniobra de los alimentadores principales.",
+          "Tablero de distribución: protege y opera los circuitos de la instalación; alimentado desde un TG, TG auxiliar o el empalme.",
+          "Tableros de arranques electrónicos (soft starter, variador de frecuencia) para motores de compresores, bombas, molinos y otros.",
+          "Tablero de transferencia automática y manual para grupo electrógeno.",
+          "Tablero de AVR (reguladores de voltaje).",
+          "Tablero de banco de condensadores fijos y automáticos: corrige el factor de potencia y reduce el consumo energético y los costos.",
+          "Estructuras autosoportadas y adosables."
+        ]
+      },
+      {
+        "slug": "montaje-mantenimiento-baja-tension",
+        "name": "Montaje y mantenimiento en baja tensión",
+        "summary": "",
+        "items": [
+          "Instalaciones especiales en hospitales, hoteles y aeropuertos.",
+          "Instalaciones residenciales, comerciales y empresariales.",
+          "Luces finas y temporizadas; luces de emergencia.",
+          "Modificaciones de circuitos y cuadros eléctricos.",
+          "Canalizaciones y tendido de alimentaciones.",
+          "Tendido de líneas aéreas y redes de distribución.",
+          "Mantenimiento de ICP, PIA y diferenciales.",
+          "Mantenimiento de luminarias.",
+          "Regularización de comunidades en baja tensión.",
+          "Sistemas CCTV, voz y datos.",
+          "Sistemas domóticos: iluminación, persianas, estores y toldos, climatización, multimedia y seguridad."
+        ]
+      },
+      {
+        "slug": "montaje-mantenimiento-media-tension",
+        "name": "Montaje y mantenimiento en media tensión",
+        "summary": "Consultoría, proyectos, supervisión, montaje electromecánico y mantenimiento de sistemas de utilización en media tensión para agroindustrias, fábricas, plantas, grifos, almacenes, molinos, clínicas, universidades, colegios, centros comerciales y otros.",
+        "items": [
+          "Instalación y mantenimiento de redes de media tensión y subestaciones de distribución aéreas, tipo caseta, pedestal o compactas.",
+          "Proyectos y montaje de sistemas de distribución: líneas y redes primarias, conexiones domiciliarias y alumbrado público.",
+          "Montaje y mantenimiento de líneas y subestaciones de transmisión de media tensión."
+        ]
+      },
+      {
+        "slug": "sistemas-aterramiento-electrico-spat",
+        "name": "Sistemas de aterramiento eléctrico (SPAT)",
+        "summary": "Garantizan la conexión a tierra de los equipos (transformadores, motores) y la integridad del personal.",
+        "items": [
+          "Mediciones de resistividad de suelos.",
+          "Reporte técnico de la medición.",
+          "Cálculo y diseño del sistema.",
+          "Suministro de materiales e instalación.",
+          "Conexiones exotérmicas.",
+          "Diagnóstico de la instalación en planta con recomendaciones de optimización."
+        ]
+      },
+      {
+        "slug": "monitoreo-parametros-electricos",
+        "name": "Monitoreo y análisis de parámetros eléctricos en sistemas trifásicos",
+        "summary": "Técnicos especializados instalan analizadores de redes en la acometida del equipo o instalación y entregan un informe con recomendaciones.",
+        "items": [
+          "Mejorar la confiabilidad de los sistemas eléctricos.",
+          "Disminuir paradas de producción no programadas y pérdida de energía.",
+          "Incrementar la vida útil de los equipos.",
+          "Reducir los costos de mantenimiento correctivo."
+        ]
+      }
+    ]
+  }
+]

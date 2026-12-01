@@ -1,0 +1,84 @@
+[
+  {
+    "id": "dingxin",
+    "name": "Dingxin",
+    "legalName": "Wuhan Dingxin Mechanical & Electric Equipment Co., Ltd",
+    "country": "China",
+    "summary": "Marca de referencia en el beneficiado de arroz, café, frejol, soya, quinua, sésamo, chía y gran variedad de granos. Soluciones donde la calidad, el costo competitivo y la confiabilidad son primordiales.",
+    "logo": ""
+  },
+  {
+    "id": "wesort",
+    "name": "Wesort",
+    "legalName": "Shen Zhen Wesort Optoelectronic Co., Ltd",
+    "country": "China",
+    "summary": "Solución profesional para la selección electrónica por color y forma de diversos productos, alta calidad en el retiro de impurezas.",
+    "logo": ""
+  },
+  {
+    "id": "lauffer-vision",
+    "name": "Lauffer Vision",
+    "legalName": "",
+    "country": "Alemania / China",
+    "summary": "Selección óptica para alimentos.",
+    "logo": ""
+  },
+  {
+    "id": "jintian-pack",
+    "name": "Jintian Pack",
+    "legalName": "Foshan Jintian Packing Machinery Co., Ltd",
+    "country": "China",
+    "summary": "Envasadoras automáticas de alta precisión en la dosificación y perfecta estandarización de los paquetes, rápido intercambio de formatos y casi libres de mantenimiento.",
+    "logo": ""
+  },
+  {
+    "id": "kongskilde",
+    "name": "Kongskilde Industries",
+    "legalName": "",
+    "country": "Dinamarca",
+    "headquarters": "Sorø",
+    "summary": "Servicio y soporte técnico prácticamente en cualquier lugar; producción propia de máquinas y componentes clave.",
+    "logo": ""
+  },
+  {
+    "id": "eclipse-magnetics",
+    "name": "Eclipse Magnetics",
+    "legalName": "",
+    "country": "Reino Unido",
+    "summary": "100 años de experiencia en diseño y fabricación de sistemas magnéticos de alto rendimiento.",
+    "logo": ""
+  },
+  {
+    "id": "metal-protector",
+    "name": "Metal Protector",
+    "legalName": "",
+    "country": "Brasil",
+    "summary": "Detectores de metales altamente sensibles; cumple RDC 14 Anvisa y HACCP.",
+    "logo": ""
+  },
+  {
+    "id": "prado-silos",
+    "name": "Prado Silos",
+    "legalName": "",
+    "country": "",
+    "since": "1952",
+    "summary": "70 años de experiencia; se presenta como el fabricante de silos con más experiencia de Europa, especializado en plantas de almacenamiento a medida.",
+    "logo": ""
+  },
+  {
+    "id": "bairan",
+    "name": "Bairan",
+    "legalName": "",
+    "country": "",
+    "summary": "Quemadores industriales de alta calidad a precios competitivos.",
+    "logo": ""
+  },
+  {
+    "id": "florapower",
+    "name": "Florapower",
+    "legalName": "",
+    "country": "Alemania",
+    "summary": "Planificación, producción e implantación a nivel mundial de molinos de aceite vegetal.",
+    "logo": ""
+  }
+]

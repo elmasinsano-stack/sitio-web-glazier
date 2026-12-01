@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Proyectos industriales de Mecatrónica Glazier." />
+    <meta name="theme-color" content="#071b36" />
+    <title>Proyectos | Mecatrónica Glazier</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body id="top" data-page="proyectos">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Mecatrónica Glazier, inicio">
+        <span class="brand-mark" aria-hidden="true">MG</span>
+        <span class="brand-name">MECATRÓNICA <strong>GLAZIER</strong></span>
+      </a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-nav"
+        aria-label="Abrir menú"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="index.html" data-page-link="inicio">Inicio</a>
+        <a href="empresa.html" data-page-link="empresa">Empresa</a>
+        <a href="soluciones.html" data-page-link="soluciones">Soluciones</a>
+        <a href="maquinaria.html" data-page-link="maquinaria">Maquinaria</a>
+        <a href="proyectos.html" data-page-link="proyectos">Proyectos</a>
+        <a class="nav-contact" href="contacto.html" data-page-link="contacto">
+          Contacto <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="subpage-hero project-page-hero">
+        <div class="subpage-hero-inner reveal">
+          <p class="eyebrow eyebrow-light"><span></span> TRABAJO Y EXPERIENCIA</p>
+          <h1>Ideas que toman<br /><span>forma.</span></h1>
+          <p>
+            Un espacio para presentar proyectos ejecutados, soluciones desarrolladas y el
+            trabajo de tu equipo.
+          </p>
+          <a class="button button-red" href="#portfolio">Explorar proyectos <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="project-hero-stack reveal" aria-hidden="true">
+          <div class="stack-card stack-back"></div>
+          <div class="stack-card stack-mid"></div>
+          <div class="stack-card stack-front">
+            <span>MG</span>
+            <small>PROYECTOS<br />INDUSTRIALES</small>
+          </div>
+          <i></i>
+        </div>
+      </section>
+
+      <section class="portfolio section-pad" id="portfolio">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span></span> PORTAFOLIO</p>
+            <h2>Proyectos <span>ejecutados.</span></h2>
+          </div>
+          <p>Filtra por categoría. Abre cada tarjeta para desplegar su descripción.</p>
+        </div>
+        <div class="project-filters" role="group" aria-label="Filtrar proyectos">
+          <button class="project-filter is-active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+          <button class="project-filter" type="button" data-filter="maquinaria" aria-pressed="false">Maquinaria</button>
+          <button class="project-filter" type="button" data-filter="automatizacion" aria-pressed="false">Automatización</button>
+          <button class="project-filter" type="button" data-filter="ingenieria" aria-pressed="false">Ingeniería</button>
+        </div>
+        <!-- Sustituye los nombres, textos e imágenes de ejemplo con información autorizada de proyectos reales. -->
+        <div class="portfolio-grid">
+          <article class="portfolio-card reveal" data-category="maquinaria">
+            <figure class="image-slot portfolio-image">
+              <div class="image-art image-art-industrial" aria-hidden="true">
+                <span class="image-art-mark">01</span>
+              </div>
+              <figcaption>FOTO DEL PROYECTO</figcaption>
+            </figure>
+            <div class="portfolio-copy">
+              <span>MAQUINARIA</span>
+              <h3>Nombre del proyecto</h3>
+              <details>
+                <summary>Ver descripción <span aria-hidden="true"></span></summary>
+                <p>Añade una descripción breve: el reto, el trabajo realizado y el resultado que puedas compartir.</p>
+              </details>
+            </div>
+          </article>
+          <article class="portfolio-card reveal" data-category="automatizacion">
+            <figure class="image-slot portfolio-image">
+              <div class="image-art image-art-plant" aria-hidden="true">
+                <span class="image-art-mark">02</span>
+              </div>
+              <figcaption>FOTO DEL PROYECTO</figcaption>
+            </figure>
+            <div class="portfolio-copy">
+              <span>AUTOMATIZACIÓN</span>
+              <h3>Nombre del proyecto</h3>
+              <details>
+                <summary>Ver descripción <span aria-hidden="true"></span></summary>
+                <p>Añade una descripción breve: el reto, el trabajo realizado y el resultado que puedas compartir.</p>
+              </details>
+            </div>
+          </article>
+          <article class="portfolio-card reveal" data-category="ingenieria">
+            <figure class="image-slot portfolio-image">
+              <div class="image-art image-art-detail" aria-hidden="true">
+                <span class="image-art-mark">03</span>
+              </div>
+              <figcaption>FOTO DEL PROYECTO</figcaption>
+            </figure>
+            <div class="portfolio-copy">
+              <span>INGENIERÍA</span>
+              <h3>Nombre del proyecto</h3>
+              <details>
+                <summary>Ver descripción <span aria-hidden="true"></span></summary>
+                <p>Añade una descripción breve: el reto, el trabajo realizado y el resultado que puedas compartir.</p>
+              </details>
+            </div>
+          </article>
+          <article class="portfolio-card reveal" data-category="maquinaria">
+            <figure class="image-slot portfolio-image">
+              <div class="image-art image-art-agro" aria-hidden="true">
+                <span class="image-art-mark">04</span>
+              </div>
+              <figcaption>FOTO DEL PROYECTO</figcaption>
+            </figure>
+            <div class="portfolio-copy">
+              <span>MAQUINARIA</span>
+              <h3>Nombre del proyecto</h3>
+              <details>
+                <summary>Ver descripción <span aria-hidden="true"></span></summary>
+                <p>Añade una descripción breve: el reto, el trabajo realizado y el resultado que puedas compartir.</p>
+              </details>
+            </div>
+          </article>
+          <article class="portfolio-card reveal" data-category="automatizacion">
+            <figure class="image-slot portfolio-image">
+              <div class="image-art image-art-company" aria-hidden="true">
+                <span class="image-art-mark">05</span>
+              </div>
+              <figcaption>FOTO DEL PROYECTO</figcaption>
+            </figure>
+            <div class="portfolio-copy">
+              <span>AUTOMATIZACIÓN</span>
+              <h3>Nombre del proyecto</h3>
+              <details>
+                <summary>Ver descripción <span aria-hidden="true"></span></summary>
+                <p>Añade una descripción breve: el reto, el trabajo realizado y el resultado que puedas compartir.</p>
+              </details>
+            </div>
+          </article>
+          <article class="portfolio-card reveal" data-category="ingenieria">
+            <figure class="image-slot portfolio-image">
+              <div class="image-art image-art-industrial" aria-hidden="true">
+                <span class="image-art-mark">06</span>
+              </div>
+              <figcaption>FOTO DEL PROYECTO</figcaption>
+            </figure>
+            <div class="portfolio-copy">
+              <span>INGENIERÍA</span>
+              <h3>Nombre del proyecto</h3>
+              <details>
+                <summary>Ver descripción <span aria-hidden="true"></span></summary>
+                <p>Añade una descripción breve: el reto, el trabajo realizado y el resultado que puedas compartir.</p>
+              </details>
+            </div>
+          </article>
+        </div>
+        <p class="filter-empty" hidden>No hay proyectos en esta categoría todavía.</p>
+      </section>
+
+      <section class="cta-band">
+        <div>
+          <p class="eyebrow eyebrow-light"><span></span> CADA PROYECTO EMPIEZA CON UNA CONVERSACIÓN</p>
+          <h2>¿Qué podemos crear<br />contigo?</h2>
+        </div>
+        <a class="button button-red" href="contacto.html">Conversemos <span aria-hidden="true">→</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand brand-footer" href="index.html">
+        <span class="brand-mark" aria-hidden="true">MG</span>
+        <span class="brand-name">MECATRÓNICA <strong>GLAZIER</strong></span>
+      </a>
+      <p>Ingeniería y soluciones industriales</p>
+      <a class="back-top" href="#top">VOLVER ARRIBA ↑</a>
+    </footer>
+  </body>
+</html>

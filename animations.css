@@ -1,0 +1,380 @@
+html.motion-enabled *,
+html.motion-enabled *::before,
+html.motion-enabled *::after {
+  transition-property: transform, opacity !important;
+  transition-duration: var(--duration-interaction) !important;
+  transition-timing-function: var(--ease-standard) !important;
+}
+
+html:not(.motion-enabled) *,
+html:not(.motion-enabled) *::before,
+html:not(.motion-enabled) *::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+
+html.js-ready.motion-enabled .reveal {
+  opacity: 0;
+  transform: translateY(var(--distance-reveal));
+  transition-property: opacity, transform !important;
+  transition-duration: var(--duration-reveal) !important;
+  transition-timing-function: var(--ease-out) !important;
+}
+
+html.js-ready.motion-enabled .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal.is-animating {
+  will-change: transform, opacity;
+}
+
+html.js-ready:not(.motion-enabled) .reveal,
+html.js-ready:not(.motion-enabled) .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+html.js-ready.motion-enabled .reveal[data-reveal-order="2"] {
+  transition-delay: var(--duration-stagger-2) !important;
+}
+
+html.js-ready.motion-enabled .reveal[data-reveal-order="3"] {
+  transition-delay: var(--duration-stagger-3) !important;
+}
+
+html.js-ready.motion-enabled .reveal[data-reveal-order="4"] {
+  transition-delay: var(--duration-stagger-4) !important;
+}
+
+html.js-ready.motion-enabled .reveal[data-reveal-order="5"] {
+  transition-delay: var(--duration-stagger-5) !important;
+}
+
+html.js-ready.motion-enabled .reveal[data-reveal-order="6"] {
+  transition-delay: var(--duration-stagger-6) !important;
+}
+
+html.motion-enabled .product-route-view {
+  animation-duration: var(--duration-page);
+}
+
+html:not(.motion-enabled) .product-route-view {
+  animation: none;
+}
+
+html.motion-enabled .site-header {
+  transition: none !important;
+}
+
+html.motion-enabled .main-nav {
+  transition-property: opacity, transform, visibility !important;
+  transition-duration: var(--duration-interaction), var(--duration-interaction), 0s !important;
+}
+
+html.motion-enabled .brand-mark {
+  transition: transform var(--duration-interaction) var(--ease-standard) !important;
+}
+
+html.motion-enabled .site-header.is-compact .brand-mark {
+  transform: scale(var(--scale-header-compact));
+}
+
+html.motion-enabled .products-hero__scroll {
+  animation-play-state: paused;
+}
+
+html.motion-enabled .products-hero__scroll.is-in-view {
+  animation-play-state: running;
+}
+
+html.motion-enabled .home-quick-link,
+html.motion-enabled .home-brands__card,
+html.motion-enabled .solution-card,
+html.motion-enabled .solution-feature,
+html.motion-enabled .project-card,
+html.motion-enabled .portfolio-card,
+html.motion-enabled .machine-product,
+html.motion-enabled .product-category-card,
+html.motion-enabled .product-brand-card,
+html.motion-enabled .product-card,
+html.motion-enabled .process-subservice-card {
+  transition-property: transform, opacity !important;
+  transition-duration: var(--duration-interaction) !important;
+}
+
+html.motion-enabled .home-quick-link__media img,
+html.motion-enabled .home-brands__media img,
+html.motion-enabled .product-category-card__picture img,
+html.motion-enabled .product-brand-card__logo img,
+html.motion-enabled .product-card__picture img,
+html.motion-enabled .process-subservice-card__picture img {
+  transition-property: transform, opacity !important;
+  transition-duration: var(--duration-interaction) !important;
+}
+
+html.motion-enabled .home-quick-link__action,
+html.motion-enabled .product-category-card__arrow {
+  transition-property: transform, opacity !important;
+  transition-duration: var(--duration-interaction) !important;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  html.motion-enabled .home-quick-link:hover,
+  html.motion-enabled .home-brands__card:hover,
+  html.motion-enabled .solution-card:hover,
+  html.motion-enabled .solution-feature:hover,
+  html.motion-enabled .project-card:hover,
+  html.motion-enabled .portfolio-card:hover,
+  html.motion-enabled .machine-product:hover,
+  html.motion-enabled .product-category-card:hover,
+  html.motion-enabled .product-brand-card:hover,
+  html.motion-enabled .product-card:hover,
+  html.motion-enabled .process-subservice-card:hover {
+    transform: translateY(calc(-1 * var(--space-2)));
+  }
+
+  html.motion-enabled .home-quick-link:hover img,
+  html.motion-enabled .home-brands__card:hover img,
+  html.motion-enabled .product-category-card:hover img,
+  html.motion-enabled .product-brand-card:hover img,
+  html.motion-enabled .product-card:hover img,
+  html.motion-enabled .process-subservice-card:hover img {
+    transform: scale(var(--scale-card-hover));
+  }
+
+  html.motion-enabled .home-quick-link:hover .home-quick-link__action,
+  html.motion-enabled .product-category-card:hover .product-category-card__arrow {
+    transform: translateX(var(--space-1));
+  }
+}
+
+html.motion-enabled .home-brands__track.is-autoplaying {
+  scroll-snap-type: none;
+  scrollbar-width: none;
+}
+
+.image-loading {
+  position: relative;
+  overflow: hidden;
+  background: var(--blue-light);
+}
+
+.image-loading::before {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(110deg, var(--paper), var(--blue-light), var(--paper));
+  content: "";
+  opacity: 1;
+  transition: opacity var(--duration-reveal) var(--ease-standard);
+}
+
+.image-loading img {
+  opacity: 0;
+  transform: scale(var(--scale-image-loading));
+}
+
+.image-loaded::before {
+  opacity: 0;
+}
+
+.image-loaded img {
+  opacity: 1;
+  transform: scale(1);
+}
+
+html:not(.motion-enabled) .image-loading img {
+  opacity: 1;
+  transform: none;
+}
+
+html:not(.motion-enabled) .image-slot img {
+  will-change: auto;
+}
+
+.service-accordion__content,
+.accordion-content,
+.contact-form__status {
+  animation-play-state: paused;
+}
+
+.service-accordion__item[open] .service-accordion__content,
+.accordion-content,
+.contact-form__status.is-animating {
+  animation-name: motion-fade-up;
+  animation-duration: var(--duration-reveal);
+  animation-timing-function: var(--ease-out);
+  animation-fill-mode: both;
+}
+
+.service-accordion__item.is-in-view[open] .service-accordion__content,
+.accordion-content.is-in-view,
+.contact-form__status.is-animating.is-in-view:not([hidden]) {
+  animation-play-state: running;
+}
+
+.contact-form__status.is-animating.is-in-view {
+  will-change: transform, opacity;
+}
+
+@media (max-width: 767px) {
+  html.motion-enabled .product-filter-panel[open] {
+    animation: motion-sheet-in var(--duration-reveal) var(--ease-out) both;
+  }
+}
+
+html.motion-enabled .floating-whatsapp {
+  animation: motion-whatsapp-pulse var(--duration-whatsapp-pulse) var(--ease-standard) infinite;
+  animation-play-state: paused;
+}
+
+html.motion-enabled .floating-whatsapp.is-in-view {
+  animation-play-state: running;
+  will-change: transform, opacity;
+}
+
+html.motion-enabled .hero-content,
+html.motion-enabled .hero-visual {
+  animation: none;
+}
+
+html.motion-enabled .ring-inner,
+html.motion-enabled .machine-cube,
+html.motion-enabled .orbit-b,
+html.motion-enabled .orbit-orbit,
+html.motion-enabled .contact-orbit,
+html.motion-enabled .image-slot img,
+html.motion-enabled .floating-whatsapp {
+  animation-play-state: paused;
+  will-change: auto;
+}
+
+html.motion-enabled .ring-inner {
+  animation-duration: var(--duration-hero-orbit);
+  animation-timing-function: var(--ease-linear);
+}
+
+html.motion-enabled .machine-cube {
+  animation-duration: var(--duration-machine-cube);
+  animation-timing-function: var(--ease-linear);
+}
+
+html.motion-enabled .orbit-b,
+html.motion-enabled .orbit-orbit {
+  animation-duration: var(--duration-machine-orbit);
+  animation-timing-function: var(--ease-linear);
+}
+
+html.motion-enabled .image-slot img {
+  animation-duration: var(--duration-image-drift);
+  animation-timing-function: var(--ease-drift);
+}
+
+@media (max-width: 1023px) {
+  html.motion-enabled .ring-inner,
+  html.motion-enabled .machine-cube,
+  html.motion-enabled .orbit-b,
+  html.motion-enabled .orbit-orbit,
+  html.motion-enabled .contact-orbit,
+  html.motion-enabled .image-slot img {
+    animation: none;
+  }
+
+  html.motion-enabled .floating-whatsapp {
+    animation: none;
+  }
+}
+
+@media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+  html.motion-enabled .ring-inner.is-in-view,
+  html.motion-enabled .machine-cube.is-in-view,
+  html.motion-enabled .orbit-b.is-in-view,
+  html.motion-enabled .orbit-orbit.is-in-view,
+  html.motion-enabled .contact-orbit.is-in-view,
+  html.motion-enabled .image-slot img.is-in-view {
+    animation-play-state: running;
+  }
+
+  html.motion-enabled .image-slot img.is-in-view {
+    will-change: transform;
+  }
+}
+
+@supports (animation-timeline: scroll()) {
+  @media (min-width: 1024px) and (hover: hover) and (pointer: fine) {
+    html.motion-enabled .hero-machine {
+      animation: motion-parallax linear both;
+      animation-duration: auto;
+      animation-timeline: scroll(root block);
+      animation-range: 0px var(--parallax-range);
+      animation-play-state: paused;
+    }
+
+    html.motion-enabled .hero-machine.is-in-view {
+      animation-play-state: running;
+    }
+
+    html.motion-enabled .hero-machine.is-in-view {
+      will-change: transform;
+    }
+  }
+}
+
+@keyframes motion-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(var(--distance-reveal));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes motion-sheet-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--space-8));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes motion-whatsapp-pulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: var(--opacity-pulse);
+    transform: scale(1.035);
+  }
+}
+
+@keyframes motion-parallax {
+  to {
+    transform: translateY(var(--distance-parallax));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html *,
+  html *::before,
+  html *::after {
+    animation: none !important;
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+
+  html.js-ready .reveal,
+  html.js-ready .reveal.is-visible {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

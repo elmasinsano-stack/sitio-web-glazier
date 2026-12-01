@@ -3,16 +3,40 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <base href="/" />
     <meta
       name="description"
       content="Mecatrónica Glazier: ingeniería y soluciones industriales."
     />
     <meta name="theme-color" content="#071b36" />
     <title>Mecatrónica Glazier | Ingeniería y soluciones industriales</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="MECATRÓNICA GLAZIER" />
+    <meta property="og:title" content="Mecatrónica Glazier | Ingeniería y soluciones industriales" />
+    <meta property="og:description" content="Mecatrónica Glazier: ingeniería y soluciones industriales." />
+    <meta property="og:image" content="/social-card.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mecatrónica Glazier | Ingeniería y soluciones industriales" />
+    <meta name="twitter:description" content="Mecatrónica Glazier: ingeniería y soluciones industriales." />
+    <meta name="twitter:image" content="/social-card.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="font" href="https://fonts.gstatic.com/s/manrope/v23/xn7gYHE41ni1AdIRggexSg.woff2" type="font/woff2" crossorigin />
+    <link rel="preload" as="font" href="https://fonts.gstatic.com/s/dmsans/v17/rP2Yp2ywxg089UriI5-g4vlH9VoD8Cmcqbu0-K4.woff2" type="font/woff2" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" />
+    <link rel="stylesheet" href="theme.css" />
     <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="site-layout.css" />
+    <link rel="stylesheet" href="product-catalog.css" />
+    <link rel="stylesheet" href="phase4.css" />
+    <link rel="stylesheet" href="process-pages.css" />
+    <link rel="stylesheet" href="animations.css" />
+    <link rel="stylesheet" href="print.css" media="print" />
+    <script type="module" src="script.js"></script>
   </head>
-  <body data-page="inicio">
+  <body id="top" data-page="inicio">
+    <a class="skip-link" href="#main-content">Saltar al contenido</a>
     <header class="site-header">
       <a class="brand" href="#inicio" aria-label="Mecatrónica Glazier, inicio">
         <span class="brand-mark" aria-hidden="true">MG</span>
@@ -41,7 +65,7 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main-content">
       <section class="hero" id="inicio">
         <div class="hero-grid" aria-hidden="true"></div>
         <div class="hero-content">
@@ -78,6 +102,8 @@
         </div>
         <a class="scroll-cue" href="#soluciones"><span></span> DESLIZA PARA EXPLORAR</a>
       </section>
+
+      <div class="home-data-host" data-home-content-host></div>
 
       <section class="solutions section-pad" id="soluciones">
         <div class="section-intro reveal">

@@ -1,0 +1,13 @@
+[
+  { "slug": "elaboracion-cerveza-malta", "name": "Elaboración de cerveza y malta", "summary": "", "image": "", "machines": [], "published": true },
+  { "slug": "procesadora-sal", "name": "Procesadora de sal", "summary": "", "image": "", "machines": [], "published": true },
+  { "slug": "beneficiadoras-granos", "name": "Beneficiadoras de granos", "summary": "", "image": "", "machines": ["prelimpieza-tambor-dingxin", "limpieza-vibratoria-dingxin", "limpieza-combinada-dingxin", "destoner-sacapiedras-dingxin", "aspirador-industrial-kongskilde", "descascarador-dingxin", "separador-paddy-dingxin", "brunidor-vertical-dingxin", "brunidor-horizontal-dingxin", "pulidor-agua-dingxin", "clasificador-arroz-dingxin", "clasificadora-espesor-dingxin", "wesort-ccd-mini", "wesort-ccd-2-canales", "wesort-ccd-3-canales", "wesort-ccd-4-canales", "wesort-ccd-5-canales", "lauffer-goettin-m", "lauffer-goettin-z", "lauffer-legende", "balanza-ensacadora-dingxin", "balanza-flujo-dingxin", "robot-paletizador-dingxin", "envasadora-polvo-harinas-jintian", "envasadora-cereales-jintian", "envasadora-productos-irregulares-jintian"], "published": true },
+  { "slug": "papas-fritas-y-bastones", "name": "Elaboradoras de papas fritas chips y bastones congelados", "summary": "", "image": "", "machines": [], "published": true },
+  { "slug": "chuno-y-harina-chuno", "name": "Elaboradoras de chuño y harina de chuño", "summary": "", "image": "", "machines": [], "published": true },
+  { "slug": "pure-y-harina-papa", "name": "Elaboradoras de puré y harina de papa", "summary": "", "image": "", "machines": [], "published": true },
+  { "slug": "snacks-extrusados", "name": "Producción de snacks y extrusados", "summary": "", "image": "", "machines": [], "published": true },
+  { "slug": "barras-cereales", "name": "Producción de barras de cereales", "summary": "", "image": "", "machines": [], "published": true },
+  { "slug": "almidon-harina-yuca", "name": "Procesadora de almidón y harina de yuca", "summary": "", "image": "", "machines": [], "published": true },
+  { "slug": "industrializadoras-quinua", "name": "Industrializadoras de quinua", "summary": "", "image": "", "machines": [], "published": true },
+  { "slug": "procesadoras-fideos", "name": "Procesadoras de fideos cortos y largos", "summary": "", "image": "", "machines": [], "published": true }
+]

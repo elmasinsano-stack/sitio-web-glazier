@@ -1,22 +1,5 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
-
 :root {
-  color-scheme: light;
-  --navy: #071b36;
-  --navy-soft: #0c2b52;
-  --blue: #1769c2;
-  --blue-light: #eaf2fb;
-  --red: #e3313c;
-  --white: #fff;
-  --paper: #f5f7fa;
-  --ink: #12243b;
-  --muted: #657388;
-  --line: #e1e7ef;
-  font-family: "DM Sans", sans-serif;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  font-family: var(--font-body);
 }
 
 * {
@@ -121,14 +104,18 @@ a {
   transform-origin: left;
   transition: transform 180ms ease;
 }
-
-.main-nav > a:not(.nav-contact):hover {
-  color: var(--navy);
+@media (hover: hover) and (pointer: fine) {
+  .main-nav > a:not(.nav-contact):hover {
+    color: var(--navy);
+  }
 }
 
-.main-nav > a:not(.nav-contact):hover::after {
-  transform: scaleX(1);
+@media (hover: hover) and (pointer: fine) {
+  .main-nav > a:not(.nav-contact):hover::after {
+    transform: scaleX(1);
+  }
 }
+
 
 .nav-contact {
   display: inline-flex;
@@ -140,10 +127,12 @@ a {
   background: var(--navy);
   transition: background 180ms ease;
 }
-
-.nav-contact:hover {
-  background: var(--blue);
+@media (hover: hover) and (pointer: fine) {
+  .nav-contact:hover {
+    background: var(--blue);
+  }
 }
+
 
 .nav-contact span {
   color: #ff5b64;
@@ -216,7 +205,7 @@ p {
 h1,
 h2,
 h3 {
-  font-family: "Manrope", sans-serif;
+  font-family: var(--font-heading);
 }
 
 h1 {
@@ -265,19 +254,23 @@ h1 span {
   font-weight: 700;
   transition: transform 180ms ease, background 180ms ease, border-color 180ms ease;
 }
-
-.button:hover {
-  transform: translateY(-3px);
+@media (hover: hover) and (pointer: fine) {
+  .button:hover {
+    transform: translateY(-3px);
+  }
 }
+
 
 .button-red {
   color: var(--white);
   background: var(--red);
 }
-
-.button-red:hover {
-  background: #c82430;
+@media (hover: hover) and (pointer: fine) {
+  .button-red:hover {
+    background: #c82430;
+  }
 }
+
 
 .button > span {
   font-size: 1rem;
@@ -296,10 +289,12 @@ h1 span {
   color: #ff5862;
   transition: transform 180ms ease;
 }
-
-.text-link:hover span {
-  transform: translateY(3px);
+@media (hover: hover) and (pointer: fine) {
+  .text-link:hover span {
+    transform: translateY(3px);
+  }
 }
+
 
 .hero-visual {
   position: relative;
@@ -481,14 +476,16 @@ h2 span {
   background: var(--white);
   transition: transform 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
 }
-
-.solution-card:hover,
-.solution-feature:hover {
-  z-index: 1;
-  border-color: #bed0e6;
-  box-shadow: 0 18px 40px rgba(20, 51, 89, 0.1);
-  transform: translateY(-5px);
+@media (hover: hover) and (pointer: fine) {
+  .solution-card:hover,
+  .solution-feature:hover {
+    z-index: 1;
+    border-color: #bed0e6;
+    box-shadow: 0 18px 40px rgba(20, 51, 89, 0.1);
+    transform: translateY(-5px);
+  }
 }
+
 
 .card-index {
   position: absolute;
@@ -511,11 +508,13 @@ h2 span {
   place-items: center;
   transition: color 180ms ease, background 180ms ease;
 }
-
-.solution-card:hover .service-icon {
-  color: var(--white);
-  background: var(--blue);
+@media (hover: hover) and (pointer: fine) {
+  .solution-card:hover .service-icon {
+    color: var(--white);
+    background: var(--blue);
+  }
 }
+
 
 .service-icon svg {
   width: 29px;
@@ -572,10 +571,12 @@ h2 span {
   border-radius: 50%;
   content: "";
 }
-
-.solution-feature:hover {
-  border-color: var(--navy);
+@media (hover: hover) and (pointer: fine) {
+  .solution-feature:hover {
+    border-color: var(--navy);
+  }
 }
+
 
 .feature-kicker {
   color: #b5c8df;
@@ -752,11 +753,13 @@ h2 span {
   color: var(--white);
   background: transparent;
 }
-
-.button-outline:hover {
-  border-color: var(--white);
-  background: rgba(255, 255, 255, 0.08);
+@media (hover: hover) and (pointer: fine) {
+  .button-outline:hover {
+    border-color: var(--white);
+    background: rgba(255, 255, 255, 0.08);
+  }
 }
+
 
 .projects {
   background: var(--paper);
@@ -791,11 +794,13 @@ h2 span {
   box-shadow: 0 7px 25px rgba(20, 43, 72, 0.04);
   transition: transform 220ms ease, box-shadow 220ms ease;
 }
-
-.project-card:hover {
-  box-shadow: 0 18px 40px rgba(20, 43, 72, 0.12);
-  transform: translateY(-5px);
+@media (hover: hover) and (pointer: fine) {
+  .project-card:hover {
+    box-shadow: 0 18px 40px rgba(20, 43, 72, 0.12);
+    transform: translateY(-5px);
+  }
 }
+
 
 .project-art {
   position: relative;
@@ -917,11 +922,13 @@ h2 span {
   place-items: center;
   transition: color 180ms ease, border-color 180ms ease;
 }
-
-.client-list span:hover {
-  border-color: #afc8e5;
-  color: var(--blue);
+@media (hover: hover) and (pointer: fine) {
+  .client-list span:hover {
+    border-color: #afc8e5;
+    color: var(--blue);
+  }
 }
+
 
 .contact {
   color: var(--white);
@@ -961,20 +968,24 @@ h2 span {
   border: 1px solid rgba(255, 255, 255, 0.2);
   transition: border-color 180ms ease, background 180ms ease;
 }
-
-.contact-item:hover {
-  border-color: rgba(255, 255, 255, 0.55);
-  background: rgba(255, 255, 255, 0.05);
+@media (hover: hover) and (pointer: fine) {
+  .contact-item:hover {
+    border-color: rgba(255, 255, 255, 0.55);
+    background: rgba(255, 255, 255, 0.05);
+  }
 }
+
 
 .contact-item-placeholder {
   cursor: default;
 }
-
-.contact-item-placeholder:hover {
-  border-color: rgba(255, 255, 255, 0.2);
-  background: transparent;
+@media (hover: hover) and (pointer: fine) {
+  .contact-item-placeholder:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    background: transparent;
+  }
 }
+
 
 .contact-icon {
   display: grid;
@@ -1516,15 +1527,19 @@ h2 span {
   color: var(--red);
   transition: transform 180ms ease;
 }
-
-.card-action:hover span,
-.inline-link:hover span {
-  transform: translateX(4px);
+@media (hover: hover) and (pointer: fine) {
+  .card-action:hover span,
+  .inline-link:hover span {
+    transform: translateX(4px);
+  }
 }
 
-.solution-card:hover .card-action {
-  color: var(--navy);
+@media (hover: hover) and (pointer: fine) {
+  .solution-card:hover .card-action {
+    color: var(--navy);
+  }
 }
+
 
 .page-hero,
 .subpage-hero {
@@ -1620,10 +1635,12 @@ h2 span {
   transform: perspective(1000px) rotateY(-7deg) rotateX(2deg);
   transition: transform 450ms ease;
 }
-
-.company-image:hover {
-  transform: perspective(1000px) rotateY(0) rotateX(0) translateY(-4px);
+@media (hover: hover) and (pointer: fine) {
+  .company-image:hover {
+    transform: perspective(1000px) rotateY(0) rotateX(0) translateY(-4px);
+  }
 }
+
 
 .image-art {
   position: absolute;
@@ -1656,14 +1673,18 @@ h2 span {
   border-color: rgba(239, 62, 71, 0.9);
   transform: rotateX(65deg) rotateZ(34deg);
 }
-
-.image-slot:hover .image-art::before {
-  transform: rotateX(52deg) rotateZ(12deg) scale(1.12);
+@media (hover: hover) and (pointer: fine) {
+  .image-slot:hover .image-art::before {
+    transform: rotateX(52deg) rotateZ(12deg) scale(1.12);
+  }
 }
 
-.image-slot:hover .image-art::after {
-  transform: rotateX(52deg) rotateZ(70deg) scale(1.08);
+@media (hover: hover) and (pointer: fine) {
+  .image-slot:hover .image-art::after {
+    transform: rotateX(52deg) rotateZ(70deg) scale(1.08);
+  }
 }
+
 
 .image-art-mark {
   position: relative;
@@ -1764,11 +1785,13 @@ h2 span {
   box-shadow: 0 10px 28px rgba(20, 43, 72, 0.05);
   transition: transform 220ms ease, box-shadow 220ms ease;
 }
-
-.value-card:hover {
-  box-shadow: 0 18px 34px rgba(20, 43, 72, 0.1);
-  transform: perspective(900px) rotateX(2deg) translateY(-4px);
+@media (hover: hover) and (pointer: fine) {
+  .value-card:hover {
+    box-shadow: 0 18px 34px rgba(20, 43, 72, 0.1);
+    transform: perspective(900px) rotateX(2deg) translateY(-4px);
+  }
 }
+
 
 .value-card > span {
   color: var(--blue);
@@ -1852,10 +1875,12 @@ h2 span {
   color: var(--white);
   background: var(--blue);
 }
-
-.button-blue:hover {
-  background: #0e559e;
+@media (hover: hover) and (pointer: fine) {
+  .button-blue:hover {
+    background: #0e559e;
+  }
 }
+
 
 .subpage-hero {
   min-height: 520px;
@@ -2049,10 +2074,12 @@ h2 span {
   animation: cube-turn 18s linear infinite;
   transition: animation-play-state 180ms ease;
 }
-
-.machine-scene:hover .machine-cube {
-  animation-play-state: paused;
+@media (hover: hover) and (pointer: fine) {
+  .machine-scene:hover .machine-cube {
+    animation-play-state: paused;
+  }
 }
+
 
 .cube-face {
   position: absolute;
@@ -2115,11 +2142,13 @@ h2 span {
   box-shadow: 0 12px 32px rgba(20, 43, 72, 0.06);
   transition: transform 240ms ease, box-shadow 240ms ease;
 }
-
-.machine-product:hover {
-  box-shadow: 0 22px 42px rgba(20, 43, 72, 0.13);
-  transform: perspective(1100px) rotateY(-2deg) translateY(-5px);
+@media (hover: hover) and (pointer: fine) {
+  .machine-product:hover {
+    box-shadow: 0 22px 42px rgba(20, 43, 72, 0.13);
+    transform: perspective(1100px) rotateY(-2deg) translateY(-5px);
+  }
 }
+
 
 .product-image {
   height: 240px;
@@ -2246,18 +2275,24 @@ h2 span {
   letter-spacing: 0.12em;
   line-height: 1.7;
 }
-
-.project-hero-stack:hover .stack-back {
-  transform: translate3d(55px, -30px, -80px) rotateY(25deg) rotateZ(12deg);
+@media (hover: hover) and (pointer: fine) {
+  .project-hero-stack:hover .stack-back {
+    transform: translate3d(55px, -30px, -80px) rotateY(25deg) rotateZ(12deg);
+  }
 }
 
-.project-hero-stack:hover .stack-mid {
-  transform: translate3d(-42px, 20px, -35px) rotateY(25deg) rotateZ(-12deg);
+@media (hover: hover) and (pointer: fine) {
+  .project-hero-stack:hover .stack-mid {
+    transform: translate3d(-42px, 20px, -35px) rotateY(25deg) rotateZ(-12deg);
+  }
 }
 
-.project-hero-stack:hover .stack-front {
-  transform: translateY(-5px) rotateY(14deg) rotateZ(0);
+@media (hover: hover) and (pointer: fine) {
+  .project-hero-stack:hover .stack-front {
+    transform: translateY(-5px) rotateY(14deg) rotateZ(0);
+  }
 }
+
 
 .portfolio {
   background: var(--paper);
@@ -2284,18 +2319,25 @@ h2 span {
   transition: color 180ms ease, background 180ms ease, border-color 180ms ease;
 }
 
-.project-filter:hover,
 .project-filter.is-active {
   border-color: var(--navy);
   color: var(--white);
   background: var(--navy);
 }
+@media (hover: hover) and (pointer: fine) {
+  .project-filter:hover {
+    border-color: var(--navy);
+    color: var(--white);
+    background: var(--navy);
+  }
+}
+
 
 .project-filter:focus-visible,
 .menu-toggle:focus-visible,
 a:focus-visible,
 summary:focus-visible {
-  outline: 3px solid #f27379;
+  outline: 3px solid var(--blue);
   outline-offset: 3px;
 }
 
@@ -2311,11 +2353,13 @@ summary:focus-visible {
   box-shadow: 0 8px 26px rgba(20, 43, 72, 0.05);
   transition: opacity 220ms ease, transform 220ms ease, box-shadow 220ms ease;
 }
-
-.portfolio-card:hover {
-  box-shadow: 0 17px 36px rgba(20, 43, 72, 0.13);
-  transform: translateY(-4px);
+@media (hover: hover) and (pointer: fine) {
+  .portfolio-card:hover {
+    box-shadow: 0 17px 36px rgba(20, 43, 72, 0.13);
+    transform: translateY(-4px);
+  }
 }
+
 
 .portfolio-card[hidden] {
   display: none;
@@ -2465,18 +2509,22 @@ summary:focus-visible {
   background: var(--white);
   transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
 }
-
-.contact-option:hover {
-  border-color: #b6cbe3;
-  box-shadow: 0 12px 28px rgba(20, 43, 72, 0.08);
-  transform: translateX(3px);
+@media (hover: hover) and (pointer: fine) {
+  .contact-option:hover {
+    border-color: #b6cbe3;
+    box-shadow: 0 12px 28px rgba(20, 43, 72, 0.08);
+    transform: translateX(3px);
+  }
 }
 
-.contact-option-placeholder:hover {
-  border-color: var(--line);
-  box-shadow: none;
-  transform: none;
+@media (hover: hover) and (pointer: fine) {
+  .contact-option-placeholder:hover {
+    border-color: var(--line);
+    box-shadow: none;
+    transform: none;
+  }
 }
+
 
 .option-icon {
   display: grid;
@@ -2741,10 +2789,12 @@ summary:focus-visible {
   transition: filter 350ms ease;
   will-change: transform;
 }
-
-.image-slot:hover img {
-  filter: saturate(1.08) contrast(1.03);
+@media (hover: hover) and (pointer: fine) {
+  .image-slot:hover img {
+    filter: saturate(1.08) contrast(1.03);
+  }
 }
+
 
 @keyframes photo-drift {
   from {
@@ -2804,7 +2854,7 @@ summary:focus-visible {
 .contact-option:focus-visible,
 .solution-feature:focus-visible,
 .menu-toggle:focus-visible {
-  outline: 3px solid #f27379;
+  outline: 3px solid var(--blue);
   outline-offset: 4px;
 }
 
@@ -2817,11 +2867,13 @@ summary:focus-visible {
 .portfolio-copy summary {
   transition: color 160ms ease;
 }
-
-.nav-contact:hover,
-.project-filter:hover {
-  transform: translateY(-2px);
+@media (hover: hover) and (pointer: fine) {
+  .nav-contact:hover,
+  .project-filter:hover {
+    transform: translateY(-2px);
+  }
 }
+
 
 @media (max-width: 760px) {
   .hero h1 {

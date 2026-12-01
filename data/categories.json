@@ -1,0 +1,56 @@
+[
+  {
+    "id": "limpieza-prelimpieza",
+    "name": "Limpieza y prelimpieza de granos",
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "beneficiado-arroz",
+    "name": "Beneficiado de arroz",
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "seleccion-electronica",
+    "name": "Selección electrónica por color y forma",
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "pesaje-envasado-paletizado",
+    "name": "Pesaje, envasado y paletizado",
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "transporte-granos",
+    "name": "Transporte de granos",
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "deteccion-separacion-contaminantes",
+    "name": "Detección y separación de contaminantes",
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "silos-almacenamiento",
+    "name": "Silos y almacenamiento",
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "energia-termica",
+    "name": "Energía térmica",
+    "summary": "",
+    "image": ""
+  },
+  {
+    "id": "molinos-aceite",
+    "name": "Molinos de aceite vegetal",
+    "summary": "",
+    "image": ""
+  }
+]
